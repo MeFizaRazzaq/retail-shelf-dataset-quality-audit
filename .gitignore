@@ -1,0 +1,31 @@
+# Original dataset - keep locally
+original_dataset/
+
+# Processed datasets
+cleaned_dataset/
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# ZIP datasets
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training outputs
+runs/
